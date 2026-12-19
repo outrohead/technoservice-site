@@ -200,3 +200,38 @@ img {
         grid-template-columns: 1fr;
     }
 }
+
+/* Дополнительная адаптация страницы курсов */
+@media (max-width: 600px) {
+    .course-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .course-list {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    .schedule {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .schedule table {
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    .schedule th,
+    .schedule td {
+        padding: 6px 4px;
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+}
