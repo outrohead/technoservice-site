@@ -235,50 +235,18 @@ img {
         overflow-wrap: anywhere;
     }
 
-    /* Карточки главной страницы и страницы о школе */
-    .benefits,
-    .steps {
+  /* Адаптация карточек на мобильных устройствах */
+@media (max-width: 600px) {
+    .feature-row {
+        display: grid;
         grid-template-columns: 1fr;
+        gap: 16px;
+        width: 100%;
     }
 
-    .benefit-card,
-    .step-card {
+    .feature {
         width: 100%;
         min-width: 0;
         box-sizing: border-box;
-    }
-}
-
-/* Исправление карточек на мобильных устройствах */
-@media (max-width: 600px) {
-    .steps,
-    .benefits {
-        display: grid !important;
-        grid-template-columns: minmax(0, 1fr) !important;
-        width: 100% !important;
-        gap: 16px !important;
-    }
-
-    .steps > *,
-    .benefits > *,
-    .step-card,
-    .benefit-card {
-        width: 100% !important;
-        min-width: 0 !important;
-        max-width: 100% !important;
-        box-sizing: border-box !important;
-    }
-
-    .container {
-        width: 100% !important;
-        max-width: 100% !important;
-        padding-left: 16px !important;
-        padding-right: 16px !important;
-        box-sizing: border-box !important;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
     }
 }
