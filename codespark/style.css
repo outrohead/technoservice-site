@@ -234,6 +234,7 @@ img {
         font-size: 11px;
         overflow-wrap: anywhere;
     }
+}
 
   /* Адаптация карточек на мобильных устройствах */
 @media (max-width: 600px) {
