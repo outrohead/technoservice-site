@@ -234,4 +234,17 @@ img {
         font-size: 11px;
         overflow-wrap: anywhere;
     }
+
+    /* Карточки главной страницы и страницы о школе */
+    .benefits,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-card,
+    .step-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
 }
