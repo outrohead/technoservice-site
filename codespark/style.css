@@ -194,3 +194,9 @@ img {
         width: calc(100% - 24px);
     }
 }
+
+@media (max-width: 600px) {
+    .course-list {
+        grid-template-columns: 1fr;
+    }
+}
